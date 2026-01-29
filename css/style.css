@@ -1,0 +1,111 @@
+/*============
+
+*,
+*::before
+*::after {
+    box-sizing: border-box;
+}
+
+
+body
+h1,
+h2,
+h3,
+h4,
+p,
+ul[class],
+ol[class],
+li,
+figure,
+figcaption,
+blockquote,
+dl,
+dd {
+    margin: 0%;
+}
+
+a {
+    text-decoration: none;
+}
+
+============*/
+
+
+body {
+    margin: 0px;
+}
+/* ================= BURGER MENU ================= */
+
+
+.header {
+    padding: 10px 0px;
+    background-color: black;
+    color: white;
+
+}
+
+.container{
+    max-width: 1430px;
+    margin: 0% auto;
+    padding: 15px;
+}
+
+.header_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+.header .header_content .nav a{
+    margin: 0 10px;
+    color: white;
+    /*==  display: none;  ==*/
+}
+
+
+.header .header_content .burger {
+    cursor: pointer;
+    display: none;
+
+}
+
+.header .header_content .burger span {
+    display: block;
+    background-color: white;
+    margin: 5px 0px;
+    width: 25px;
+    height: 2px;
+
+}
+
+
+
+
+
+
+@media(max-width: 768px){
+    .header .header_content .burger{
+        display: block;
+    }
+    .header .header_content .nav{
+        position: absolute;
+        width: 50%;
+        /*height: 50%;*/
+        top: 105px;
+        right: -100%;
+        display: flex;
+        flex-direction: column;
+        background-color: black;
+        text-align: center;
+        transition: all .3s;
+    }
+    .header .header_content .nav a{
+        margin: 0;
+        margin: 15px 0px;
+    }
+    .header .header_content .nav.active{
+        right: 0;
+    }
+}
